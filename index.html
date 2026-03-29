@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAK Digital — Websites that bring customers</title>
+    <meta
+      name="description"
+      content="DAK Digital builds websites, SEO systems, AI chatbots, and growth support for UK businesses that want more enquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient-glow"></div>
+    <main class="page-shell">
+      <header class="top-nav glass-panel">
+        <div class="brand-pill">DAK Digital</div>
+        <nav class="micro-nav" aria-label="Primary">
+          <a href="#problem-solver">Why us</a>
+          <a href="#flow">How it works</a>
+          <a href="#proof">Proof</a>
+        </nav>
+        <a class="btn btn-small" href="#contact">Book a quick call</a>
+      </header>
+
+      <section class="hero-grid" id="top">
+        <article class="hero-copy glass-panel elevated">
+          <p class="eyebrow">UK web design that behaves like a growth tool</p>
+          <h1>Websites that actually bring you customers.</h1>
+          <p class="lead">
+            Most local business sites look fine but do nothing. We build app-style websites with SEO, AI follow-up,
+            and clear conversion paths so you get more calls and enquiries.
+          </p>
+
+          <div class="state-switch" role="tablist" aria-label="Current situation">
+            <button class="state-btn active" data-state="no-site" role="tab" aria-selected="true">No Website</button>
+            <button class="state-btn" data-state="bad-site" role="tab" aria-selected="false">Bad Website</button>
+            <button class="state-btn" data-state="more-leads" role="tab" aria-selected="false">Want More Leads</button>
+          </div>
+
+          <div class="hero-state-output" id="hero-state-output" aria-live="polite">
+            <h3>Start from zero without risk.</h3>
+            <p>We design your first draft free, then only move forward if you love it.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get Your Free Website</a>
+            <a class="btn btn-ghost" href="#flow">See How It Works</a>
+          </div>
+        </article>
+
+        <aside class="hero-dash glass-panel">
+          <p class="panel-title">Live Enquiry Pulse</p>
+          <div class="pulse-cards">
+            <div class="pulse-card">
+              <span>This week</span>
+              <strong>+14 new leads</strong>
+            </div>
+            <div class="pulse-card">
+              <span>Avg response time</span>
+              <strong>34 sec</strong>
+            </div>
+            <div class="pulse-card success">
+              <span>Appointments booked</span>
+              <strong>9 confirmed</strong>
+            </div>
+          </div>
+          <div class="mini-chart" aria-hidden="true">
+            <span style="--h: 34%"></span>
+            <span style="--h: 49%"></span>
+            <span style="--h: 42%"></span>
+            <span style="--h: 68%"></span>
+            <span style="--h: 71%"></span>
+            <span style="--h: 83%"></span>
+            <span style="--h: 77%"></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="problem-tool glass-panel" id="problem-solver">
+        <div class="section-head">
+          <p class="eyebrow">Interactive Problem → Solution</p>
+          <h2>Pick your situation. See your plan.</h2>
+        </div>
+        <div class="tool-layout">
+          <div class="tool-options" role="tablist" aria-label="Business challenge">
+            <button class="tool-btn active" data-problem="invisible">People can’t find us online</button>
+            <button class="tool-btn" data-problem="old-site">Our site looks old and slow</button>
+            <button class="tool-btn" data-problem="wasted-leads">Leads come in but go cold</button>
+          </div>
+          <article class="tool-result" id="tool-result" aria-live="polite">
+            <h3>Fix visibility first.</h3>
+            <p>We structure your pages around local searches and service intent so ideal customers can find you fast.</p>
+            <ul>
+              <li>Location-led SEO pages</li>
+              <li>Google profile support</li>
+              <li>Clear enquiry CTAs on every key section</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="flow-ui" id="flow">
+        <div class="section-head">
+          <p class="eyebrow">How It Works</p>
+          <h2>Your growth pipeline, made simple.</h2>
+        </div>
+        <div class="flow-track glass-panel">
+          <article class="flow-step active">
+            <span>Step 1</span>
+            <h3>Free Design</h3>
+            <p>We mock up your homepage so you can see the direction first.</p>
+          </article>
+          <article class="flow-step">
+            <span>Step 2</span>
+            <h3>You Approve</h3>
+            <p>Fast edits, plain-English feedback, no painful process.</p>
+          </article>
+          <article class="flow-step">
+            <span>Step 3</span>
+            <h3>Go Live</h3>
+            <p>Built for speed, mobile users, and local conversions.</p>
+          </article>
+          <article class="flow-step">
+            <span>Step 4</span>
+            <h3>Monthly Growth</h3>
+            <p>SEO, updates, and AI follow-up so the site keeps working.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="roi-board" id="value">
+        <div class="section-head">
+          <p class="eyebrow">Live Value View</p>
+          <h2>See the upside before you commit.</h2>
+        </div>
+        <div class="roi-grid">
+          <article class="metric-card glass-panel">
+            <p>Potential Monthly Enquiries</p>
+            <h3 id="metric-enquiries">23</h3>
+            <small>Based on your selected growth level</small>
+          </article>
+          <article class="metric-card glass-panel">
+            <p>Estimated Extra Revenue</p>
+            <h3 id="metric-revenue">£3,900</h3>
+            <small>Conservative projection from new leads</small>
+          </article>
+          <article class="metric-card glass-panel">
+            <p>Visibility Lift</p>
+            <h3 id="metric-visibility">+68%</h3>
+            <small>Expected local search improvement</small>
+          </article>
+          <article class="slider-card glass-panel">
+            <label for="growth-range">Growth intensity</label>
+            <input type="range" id="growth-range" min="1" max="5" value="3" />
+            <div class="slider-meta">
+              <span>Steady</span>
+              <span>Aggressive</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="services-hub" id="services">
+        <div class="section-head">
+          <p class="eyebrow">Modular Services</p>
+          <h2>Build your own growth stack.</h2>
+        </div>
+        <div class="service-cards">
+          <article class="service-card" data-service="sites">
+            <h3>Websites</h3>
+            <p>Conversion-first pages built for mobile users and local buyers.</p>
+            <button class="link-btn">Expand</button>
+            <div class="service-extra">
+              Fast load times, clear offers, and CTA positioning that drives calls.
+            </div>
+          </article>
+          <article class="service-card" data-service="seo">
+            <h3>SEO</h3>
+            <p>Rank for the jobs you actually want, not vanity traffic.</p>
+            <button class="link-btn">Expand</button>
+            <div class="service-extra">
+              Local keyword mapping, page optimisation, and search visibility reports.
+            </div>
+          </article>
+          <article class="service-card" data-service="ai">
+            <h3>AI Chatbots</h3>
+            <p>Capture and qualify leads 24/7 while you are on the tools.</p>
+            <button class="link-btn">Expand</button>
+            <div class="service-extra">
+              Smart Q&amp;A, instant follow-up, and appointment prompts in real time.
+            </div>
+          </article>
+          <article class="service-card" data-service="maintenance">
+            <h3>Maintenance</h3>
+            <p>Security, updates, and support without chasing freelancers.</p>
+            <button class="link-btn">Expand</button>
+            <div class="service-extra">
+              Monthly improvements, backups, uptime checks, and direct support.
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof-lab" id="proof">
+        <div class="section-head">
+          <p class="eyebrow">Case Study Lab</p>
+          <h2>Select a project to see the jump.</h2>
+        </div>
+        <div class="proof-layout glass-panel">
+          <div class="proof-tabs">
+            <button class="proof-btn active" data-case="trade">Local Trade Co</button>
+            <button class="proof-btn" data-case="consult">Finance Consultant</button>
+            <button class="proof-btn" data-case="beauty">Beauty Studio</button>
+          </div>
+          <article class="proof-output" id="proof-output">
+            <h3>Local Trade Co</h3>
+            <p>Moved from a one-page brochure site to a local lead engine in 8 weeks.</p>
+            <div class="proof-stats">
+              <span>Enquiries: <strong>+172%</strong></span>
+              <span>Quote requests: <strong>+96%</strong></span>
+              <span>Ranking lift: <strong>Top 3 in 6 keywords</strong></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-strip glass-panel" id="about">
+        <p class="eyebrow">About DAK Digital</p>
+        <h2>Founder-led. Easy to work with. Obsessed with results.</h2>
+        <p>
+          We are a UK-based team helping local businesses look sharper and convert better online. No jargon. No bloated
+          retainers. Just smart digital systems that pull in customers.
+        </p>
+      </section>
+
+      <section class="cta-modal" id="cta">
+        <div class="cta-inner glass-panel elevated">
+          <p class="eyebrow">No-risk offer</p>
+          <h2>Get your free website concept in days, not months.</h2>
+          <p>You only move forward if it feels right. Simple as that.</p>
+          <a class="btn btn-primary" href="#contact">Start Your Free Website</a>
+        </div>
+      </section>
+
+      <section class="contact-shell glass-panel" id="contact">
+        <div>
+          <p class="eyebrow">Quick Contact</p>
+          <h2>Tell us what you need. We’ll reply fast.</h2>
+          <p>Prefer a quick chat? Call <a href="tel:+447700900111">+44 7700 900111</a> or message on WhatsApp.</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Business
+            <input type="text" name="business" placeholder="Business name" required />
+          </label>
+          <label>
+            Best contact
+            <input type="text" name="contact" placeholder="Phone or email" required />
+          </label>
+          <label>
+            Main goal
+            <textarea name="goal" rows="3" placeholder="More leads, better website, better rankings..."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send in 30 seconds</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
